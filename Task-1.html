@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            background-color: #f0f0f0;
+            font-family: Georgia, serif;
+            display: flex;
+            justify-content: center;
+            padding: 30px;
+        }
+
+        .form-container {
+            background-color: orange;
+            width: 450px;
+            padding: 25px 30px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            font-weight: bold;
+        }
+
+        p {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #555;
+            border-radius: 4px;
+        }
+
+        .gender-section label {
+            font-weight: normal;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background: white;
+            border: 1px solid black;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e3e3e3;
+        }
+    </style>
+
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Student Registration Form</h2>
+        <p>Fill in this form to register</p>
+
+        <form>
+
+            <label>First Name</label>
+            <input type="text" placeholder="Enter your first name">
+
+            <label>Last Name</label>
+            <input type="text" placeholder="Enter your last name">
+
+            <label>E-mail</label>
+            <input type="email" placeholder="Enter your e-mail">
+
+            <label>Date of Birth</label>
+            <input type="date">
+
+            <label>Set Username</label>
+            <input type="text" placeholder="Set Username">
+
+            <label>Set Password</label>
+            <input type="password" placeholder="Set password">
+
+            <label>Gender</label>
+            <div class="gender-section">
+                <label><input type="radio" name="gender"> Male</label><br>
+                <label><input type="radio" name="gender"> Female</label><br>
+                <label><input type="radio" name="gender"> Others</label>
+            </div>
+
+            <label>Course :</label>
+            <select>
+                <option>Select course</option>
+                <option>B.Tech</option>
+                <option>B.Sc</option>
+                <option>BBA</option>
+                <option>MBA</option>
+            </select>
+
+            <button type="submit">Register</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
